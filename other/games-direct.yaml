@@ -246,3 +246,13 @@ payload:
   - PROCESS-NAME,Warcraft III Launcher.exe
   - PROCESS-NAME,war3.exe
   - PROCESS-NAME,Frozen Throne.exe
+
+  # Battle.net
+  - PROCESS-NAME,Battle.net Launcher.exe
+  - PROCESS-PATH-REGEX,(?i).*\\Battle\.net\\Agent\\(.*\\)?Agent\.exe$
+  - DOMAIN-SUFFIX,battle.net
+  - DOMAIN-SUFFIX,blizzard.com
+  - DOMAIN-SUFFIX,blz-contentstack.com
+  - DOMAIN-SUFFIX,blzddist1-a.akamaihd.net
+  - DOMAIN-SUFFIX,bnetproduct-a.akamaihd.net
+  - DOMAIN-SUFFIX,blzmedia-a.akamaihd.net
